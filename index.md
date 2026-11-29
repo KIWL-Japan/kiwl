@@ -26,7 +26,7 @@ layout: default
   </article>
 
   <article>
-    <img src="{{ "/assets/images/mirainomori.jpg" | relative_url }}" alt="Children with backpacks exploring the outdoors with Mirai no Mori" width="1200" height="800" loading="lazy" decoding="async">
+    <img src="{{ "/assets/images/mirainomori.jpg" | relative_url }}" alt="Children with backpacks exploring the outdoors with Mirai no Mori">
     <div>
       <p class="eyebrow">Impact</p>
       <h2>Supporting kids in care</h2>
