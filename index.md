@@ -26,7 +26,7 @@ layout: default
   </article>
 
   <article>
-    <img src="{{ "/assets/images/kiwl-mountain-fundraising-japan.png" | relative_url }}" alt="Cyclists and road bikes at a mountain viewpoint in Japan after a charity ride">
+    <img src="{{ "/assets/images/mirainomori.jpg" | relative_url }}" alt="Children with backpacks exploring the outdoors with Mirai no Mori" width="1200" height="800" loading="lazy" decoding="async">
     <div>
       <p class="eyebrow">Impact</p>
       <h2>Supporting kids in care</h2>
