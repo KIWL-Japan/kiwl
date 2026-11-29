@@ -17,7 +17,7 @@ layout: default
 
 <section class="feature-grid">
   <article>
-    <img src="{{ "/assets/images/kiwl-coastal-ride-japan.png" | relative_url }}" alt="Road cyclists riding along a dramatic coastal road in Japan">
+    <img src="{{ "/assets/images/kiwl-coastal-ride-japan.webp" | relative_url }}" alt="Road cyclists riding along a dramatic coastal road in Japan">
     <div>
       <p class="eyebrow">Ride</p>
       <h2>Big roads, bigger purpose</h2>
